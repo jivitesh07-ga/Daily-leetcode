@@ -62,8 +62,7 @@ class Solution {
             curr = curr.next;
             list2 = list2.next;
         }   
-             //   */
-        
+           
         return result; 
     }
 }
