@@ -10,7 +10,7 @@ class Solution {
             x /= 10;
         }
 
-        // Ignore the middle digit for odd-length numbers.
+        
         return x == reversedHalf || x == reversedHalf / 10;
     }
 }
